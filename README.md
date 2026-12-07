@@ -1,59 +1,14 @@
-# Hi, I'm Ashwin Kurup 👋
+# 💫 About Me:
+### Introduction<br><br>Hey! I'm a Computer Science and Engineering undergraduate at **IIT Gandhinagar (IITGN), India**. I'm passionate about technology, problem-solving, and building things that are both useful and interesting. I enjoy exploring different areas of computer science and understanding how things work under the hood.<br><br>🏫 Pursuing a B.Tech in Computer Science and Engineering at **IIT Gandhinagar (IITGN)**<br><br>🌍 Based in India 🇮🇳<br><br>🛠️ Building projects in software development, backend engineering, and machine learning<br><br>🤝 Open to collaborating on open-source projects and interesting software projects<br><br>🌱 Currently learning **Deep Learning, Computer Systems, DSA, and C++**<br><br>📚 Exploring Machine Learning, Linux, Backend Development, and System Design<br><br>💬 Ask me about **C++, Python, DSA, Machine Learning, Linux, Git, FastAPI, and PostgreSQL**<br><br>🔍 Interested in understanding how algorithms, operating systems, and software systems work behind the scenes<br><br>⚡ Fun fact: I enjoy learning new technologies by actually building projects and experimenting with them rather than just learning the theory.
 
-### Machine Learning & Software Development
 
-I enjoy building practical machine learning models and full-stack applications, with a focus on turning ideas into useful software.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashwin.kurup_47) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ashwin-kurup-268345372) ![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kurupashwin482@gmail.com) 
 
----
+# 💻 Tech Stack:
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat-square&logo=render&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat-square&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=%white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=flat-square&logo=cmake&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=kurupashwin482-web&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=kurupashwin482-web&theme=transparent&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=kurupashwin482-web&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🚀 Featured Projects
-
-### 🧠 Heart Disease Predictor
-
-A machine learning application that predicts the likelihood of heart disease using clinical features.
-
-**Tech:** Python · KNN · Machine Learning · Data Preprocessing
-
----
-
-### 📋 Procrastination Task Manager
-
-A gamified task management web application designed to help users organize tasks, meet deadlines, and stay motivated.
-
-**Tech:** Next.js · React · TypeScript · Firebase
-
----
-
-### ✍️ Next Word Predictor
-
-An LSTM-based deep learning application that predicts the next word in a sequence using natural language processing techniques.
-
-**Tech:** Python · LSTM · Deep Learning · NLP
-
----
-
-## 🛠️ Technologies
-
-### Languages
-Python · JavaScript · TypeScript
-
-### Machine Learning & AI
-Machine Learning · Deep Learning · NLP · KNN · LSTM
-
-### Web Development
-React · Next.js · Tailwind CSS · Firebase
-
-### Tools
-Git · GitHub
-
----
-
-## 🎯 Currently Learning
-
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Full-Stack Development
-- Building and deploying practical AI applications
-
----
